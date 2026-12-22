@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+unstructured_env312/
+.venv/
+venv/
+QdrantStore/
+vector_emb/
+data/raw/
+.git_backup/
