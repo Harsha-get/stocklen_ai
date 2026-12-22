@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# EquityLens AI
+# stocklen_ai
 
 EquityLens AI is a document-grounded financial analysis assistant that lets users upload annual reports or other financial PDFs and ask natural-language questions about their contents. The application combines dense and sparse retrieval, cross-encoder reranking, and a local large language model to generate focused answers with page-level source references.
 
@@ -250,6 +249,3 @@ The response contains a grounded answer and a list of source passages with page 
 ## License
 
 This project is currently available for educational and personal portfolio use.
-=======
-# stocklen_ai
->>>>>>> origin/main
